@@ -12,7 +12,7 @@ module.exports = (env, argv) => {
       clean: true,
     },
     resolve: {
-      extensions: ['.js', '.jsx'],
+      extensions: ['.js', '.jsx', '.css'],
     },
     module: {
       rules: [
@@ -28,6 +28,10 @@ module.exports = (env, argv) => {
             },
           },
           type: 'javascript/auto',
+        },
+        {
+          test: /\.css$/,
+          type: 'css',
         },
       ],
     },
