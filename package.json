@@ -1,0 +1,22 @@
+{
+  "name": "react-project",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^2.1.10",
+    "@rspack/core": "^2.1.10",
+    "@rspack/dev-server": "^2.2.0",
+    "@rspack/plugin-html": "^0.5.8",
+    "oxlint": "^1.78.0",
+    "unplugin-oxlint": "^0.8.2"
+  },
+  "scripts": {
+    "start": "rspack serve --mode development",
+    "build": "rspack build --mode production",
+    "lint": "oxlint src/"
+  }
+}

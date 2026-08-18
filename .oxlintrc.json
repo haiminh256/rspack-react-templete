@@ -1,0 +1,19 @@
+{
+  "$schema": "https://githubusercontent.com",
+  "plugins": [
+    "react",
+    "react-hooks"
+  ],
+  "categories": {
+    "correctness": "deny",
+    "perf": "warn",
+    "suspicious": "warn"
+  },
+  "rules": {
+    "react/jsx-no-duplicate-props": "error",
+    "react/jsx-key": "error",
+    "react/no-direct-mutation-state": "error",
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn"
+  }
+}
